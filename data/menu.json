@@ -1,0 +1,54 @@
+{
+  "categories": [
+    {
+      "name": "Kaffee & Getränke",
+      "name_en": "Coffee & Beverages",
+      "items": [
+        { "name": "Espresso", "description": "Klassischer italienischer Espresso", "price": "€2.50" },
+        { "name": "Cappuccino", "description": "Cremiger Cappuccino mit Milchschaum", "price": "€3.50" },
+        { "name": "Latte Macchiato", "description": "Schichtgetränk aus Espresso und Milch", "price": "€3.80" },
+        { "name": "Flat White", "description": "Australischer Kaffee-Klassiker", "price": "€4.00" },
+        { "name": "Filterkaffee", "description": "Frisch gebrühter Filterkaffee", "price": "€2.80" },
+        { "name": "Tee Auswahl", "description": "Große Auswahl an Teesorten", "price": "€3.00" }
+      ]
+    },
+    {
+      "name": "Frühstück",
+      "name_en": "Breakfast",
+      "items": [
+        { "name": "Frühstücks-Bagel", "description": "Bagel mit Frischkäse, Lachs oder vegetarisch", "price": "€6.50" },
+        { "name": "Waffeln", "description": "Hausgemachte Waffeln mit Früchten", "price": "€7.00" },
+        { "name": "Avocado Toast", "description": "Geröstetes Brot mit Avocado und Ei", "price": "€8.50" },
+        { "name": "Frühstücks-Bowl", "description": "Gesunde Bowl mit Müsli und Früchten", "price": "€7.50" }
+      ]
+    },
+    {
+      "name": "Mittagessen & Bowls",
+      "name_en": "Lunch & Bowls",
+      "items": [
+        { "name": "Buddha Bowl", "description": "Vegane Bowl mit Quinoa und Gemüse", "price": "€10.50" },
+        { "name": "Salat Bowl", "description": "Frischer Salat mit Toppings nach Wahl", "price": "€9.50" },
+        { "name": "Sandwich", "description": "Hausgemachtes Sandwich mit Beilage", "price": "€8.00" },
+        { "name": "Suppe des Tages", "description": "Täglich wechselnde hausgemachte Suppe", "price": "€6.50" }
+      ]
+    },
+    {
+      "name": "Kuchen & Süßes",
+      "name_en": "Cakes & Sweets",
+      "items": [
+        { "name": "Hausgemachter Kuchen", "description": "Täglich wechselnde Auswahl", "price": "€4.50" },
+        { "name": "Muffins", "description": "Verschiedene Sorten", "price": "€3.50" },
+        { "name": "Cookies", "description": "Knusprige Cookies", "price": "€2.50" }
+      ]
+    }
+  ],
+  "features": [
+    "Große Auswahl an Teesorten",
+    "Guter Kaffee",
+    "Vegetarische & vegane Optionen",
+    "Frühstück & Mittagessen",
+    "Gemütliche Atmosphäre",
+    "WLAN verfügbar",
+    "Ideal zum Arbeiten am Laptop"
+  ]
+}

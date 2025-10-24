@@ -1,0 +1,26 @@
+{
+  "cafe_name": "Café & Bistro Lavanda Berlin Reinickendorf",
+  "google_rating": "4.9/5",
+  "total_reviews": "165+",
+  "instagram": "https://www.instagram.com/cafelavanda.berlin/",
+  "reviews": [
+    {
+      "author": "Google User",
+      "rating": 5,
+      "text": "Exceptional menu, also for vegetarians. Great service and friendly staff.",
+      "date": "2024"
+    },
+    {
+      "author": "Verified Customer",
+      "rating": 5,
+      "text": "Beautiful decor and cozy atmosphere. The coffee is excellent and the prices are very reasonable.",
+      "date": "2024"
+    },
+    {
+      "author": "Restaurant Guru Review",
+      "rating": 5,
+      "text": "Food: 5, Service: 5, Atmosphere: 5. Price range: €10-20 per person. Highly recommended!",
+      "date": "2024"
+    }
+  ]
+}
